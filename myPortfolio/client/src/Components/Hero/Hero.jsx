@@ -104,7 +104,7 @@ const Hero = () => {
                     <FaGithub size={18} />
                   </a>
                   <a
-                    href="https://www.linkedin.com/in/dharshan-muthukumar-24656a1ba/"
+                    href="https://www.linkedin.com/in/m-dharshan-24656a1ba/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="hero_social_btn"

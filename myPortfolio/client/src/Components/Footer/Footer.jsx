@@ -78,7 +78,7 @@ const Footer = () => {
                 <FaGithub size={18} />
               </a>
               <a
-                href="https://linkedin.com/in/dharshan-m"
+                href="https://www.linkedin.com/in/m-dharshan-24656a1ba/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="footer_icon_btn"
